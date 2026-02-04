@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Spin Slots</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="slot-machine">
+      <header class="slot-machine__header">
+        <h1>Lucky Spin Slots</h1>
+        <p>Match symbols to win. Adjust your bet and try your luck!</p>
+      </header>
+
+      <section class="slot-machine__status">
+        <div>
+          <span class="label">Credits</span>
+          <span id="credits" class="value">100</span>
+        </div>
+        <div>
+          <span class="label">Current Bet</span>
+          <span id="bet" class="value">10</span>
+        </div>
+        <div>
+          <span class="label">Last Win</span>
+          <span id="last-win" class="value">0</span>
+        </div>
+      </section>
+
+      <section class="slot-machine__reels" aria-live="polite">
+        <div class="reel" id="reel-1">🍒</div>
+        <div class="reel" id="reel-2">🍋</div>
+        <div class="reel" id="reel-3">🔔</div>
+      </section>
+
+      <section class="slot-machine__controls">
+        <div class="bet-controls">
+          <button type="button" id="bet-down">-</button>
+          <span>Bet</span>
+          <button type="button" id="bet-up">+</button>
+        </div>
+        <button type="button" id="spin" class="spin">Spin</button>
+      </section>
+
+      <section class="slot-machine__message" aria-live="polite">
+        <p id="message">Ready to spin!</p>
+      </section>
+
+      <section class="slot-machine__payouts">
+        <h2>Payouts</h2>
+        <ul>
+          <li>3x ⭐ = 8x bet</li>
+          <li>3x 🔔 = 6x bet</li>
+          <li>3x 🍇 = 5x bet</li>
+          <li>3x 🍋 = 4x bet</li>
+          <li>3x 🍒 = 3x bet</li>
+          <li>Any 2 matching = 2x bet</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
